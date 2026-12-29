@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Leafs azumino｜安曇野市の農家民宿</title>
+<meta name="description" content="長野県安曇野市堀金烏川の農家民宿、Leafs azumino。有機野菜の収穫体験ができ、ペット同伴で泊まれます。送迎があり、移住の相談もできる宿です。ご予約や料金のお問い合わせは、お電話かメールでお気軽にどうぞ。">
+<meta name="theme-color" content="#1d2f20">
+<meta property="og:title" content="Leafs azumino｜安曇野市の農家民宿">
+<meta property="og:description" content="採れたての安曇野に、ペットと泊まる。有機野菜の収穫体験ができる、堀金烏川の農家民宿です。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1446031951969-354c9c482c64?q=58&amp;w=1200&amp;h=630&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.42&amp;fp-y=0.5&amp;fp-z=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='4' fill='%231d2f20'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23e2ebc9' font-family='serif'%3EL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500&amp;family=M+PLUS+Rounded+1c:wght@800&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Leafs azumino",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "長野県",
+    "addressLocality": "安曇野市",
+    "streetAddress": "堀金烏川2189-28"
+  },
+  "telephone": "090-2529-1366",
+  "email": "leafs.azumino@gmail.com"
+}
+</script>
+<style>
+/* 色・文字・余白の一元管理（畑の葉陰・若葉・にんじん） */
+:root {
+  --color-base: #1d2f20;
+  --color-paper: #fafbf5;
+  --color-tint: #e2ebc9;
+  --color-accent: #b04a10;
+  --line-dark: rgba(29, 47, 32, .4);
+  --line-light: rgba(250, 251, 245, .4);
+  --font-heading: "M PLUS Rounded 1c", "Hiragino Maru Gothic ProN", "Yu Gothic", sans-serif;
+  --font-body: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+  --size-name: min(35vw, 24svh);
+  --size-price: min(112px, 28vw);
+  --size-l: min(32px, 8vw);
+  --size-s: 24px;
+  --size-body: 16px;
+  --size-note: 12px;
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 40px;
+  --space-5: 64px;
+  --space-6: 96px;
+  --space-7: 120px;
+  --section: 96px;
+  --gutter: 20px;
+  --radius: 12px;
+  --photo-tone: saturate(.9) contrast(1.04);
+}
+@media (min-width: 768px) {
+  :root { --size-name: min(35.6vw, 30svh); --size-price: 144px; --size-l: 44px; --section: 120px; --gutter: 40px; }
+}
+@media (min-width: 1024px) {
+  :root { --size-name: min(29.6vw, 45svh); --size-price: 176px; }
+}
+
+/* 基本 */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--color-paper); color: var(--color-base); font: 400 var(--size-body)/1.8 var(--font-body); overflow-wrap: anywhere; }
+h1, h2, h3, p, dl, dd, ol { margin: 0; padding: 0; }
+h1, h2, h3 { font-family: var(--font-heading); font-weight: 400; line-height: 1.4; letter-spacing: .08em; }
+h3 { font-size: var(--size-s); }
+p { text-wrap: pretty; }
+img, iframe { display: block; border: 0; }
+img { width: 100%; height: auto; object-fit: cover; filter: var(--photo-tone); background: #cbd6b0; }
+a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+a:focus-visible, button:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.container { width: 100%; max-width: 1100px; margin-inline: auto; padding-inline: var(--gutter); }
+.section { padding-block: var(--section); }
+.section-light { background: var(--color-paper); }
+.section-tint { background: var(--color-tint); }
+.section-dark { background: var(--color-base); color: var(--color-paper); }
+.phrase { display: inline-block; }
+.section-head { margin-bottom: var(--space-5); }
+.sublabel { font: 500 var(--size-note)/1.4 var(--font-body); letter-spacing: .32em; margin-bottom: var(--space-2); }
+.section-title { font-size: var(--size-l); }
+
+/* ボタン（にんじんの色はここと固定バーだけに使う） */
+.actions { display: flex; flex-direction: column; gap: var(--space-2); }
+.button { display: flex; align-items: center; justify-content: center; min-height: 56px; padding: var(--space-1) var(--space-3); border: 1px solid; border-radius: var(--radius); font-weight: 500; letter-spacing: .08em; text-decoration: none; white-space: nowrap; transition: background-color .2s, color .2s; }
+.button-primary { background: var(--color-accent); border-color: var(--color-accent); color: #fff; }
+.section-dark .button-primary:focus-visible, .hero .button-primary:focus-visible, .call-bar:focus-visible { outline-color: var(--color-paper); }
+.section-light .button-primary:focus-visible, .section-tint .button-primary:focus-visible { outline-color: var(--color-base); }
+.button-secondary { border-color: currentColor; }
+@media (hover: hover) {
+  .button-primary:hover { background: #913a0b; }
+  .button-secondary:hover { background: var(--color-paper); color: var(--color-base); }
+  .section-light .button-secondary:hover, .section-tint .button-secondary:hover { background: var(--color-base); color: var(--color-paper); }
+}
+
+/* ヘッダー */
+.site-header { position: absolute; inset: 0 0 auto; z-index: 2; color: var(--color-paper); padding-top: env(safe-area-inset-top); }
+.site-header .container { display: flex; align-items: center; justify-content: space-between; min-height: 64px; max-width: none; }
+.header-name { font: 400 var(--size-body)/1.4 var(--font-heading); letter-spacing: .08em; }
+.header-call { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* ファーストビュー（宿名の文字を、本物の葉で満たす） */
+.header-name { font-size: 16px; letter-spacing: .02em; }
+.site-header { color: var(--color-base); }
+.hero { position: relative; height: 100vh; height: 100svh; min-height: 600px; overflow: hidden; background: var(--color-tint); color: var(--color-paper); }
+.hero-photo { position: absolute; inset: 0; overflow: hidden; }
+.hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 42% 50%; transform-origin: 45% 60%; animation: slow-zoom 20s ease-out forwards; }
+.hero-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(29,47,32,.96), rgba(29,47,32,.86) 28%, rgba(29,47,32,.1) 54%, rgba(29,47,32,0) 62%); }
+@keyframes slow-zoom { to { transform: scale(1.06); } }
+.hero-title { position: absolute; top: calc(72px + env(safe-area-inset-top)); inset-inline: var(--gutter); color: var(--color-base); font: 800 var(--size-name)/1 var(--font-heading); letter-spacing: -.05em; }
+.hero-title span { display: block; white-space: nowrap; }
+.name-leaf { width: max-content; margin-left: -.06em; padding: .04em .06em .06em 0; color: #2f5a1c; }
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .name-leaf { background: linear-gradient(rgba(24,58,14,.34), rgba(24,58,14,.34)), url("https://images.unsplash.com/photo-1622206151226-18ca2c9ab4a1?q=80&w=1200&auto=format&fit=crop") 50% 76% / 150% auto; -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
+}
+.name-place { font-size: .27em; line-height: 1.2; letter-spacing: .3em; margin-top: -.3em; }
+.hero-foot { position: absolute; inset: auto 0 0; padding: 0 var(--gutter) calc(var(--space-3) + env(safe-area-inset-bottom)); }
+.hero-catch { font: 800 min(30px, 7.8vw)/1.4 var(--font-heading); letter-spacing: 0; }
+.hero-sub { margin-block: var(--space-1) var(--space-3); line-height: 1.7; }
+
+/* 選ばれる理由 */
+.reason-item { border-top: 1px solid var(--line-dark); padding-block: var(--space-3) var(--space-4); }
+.reason-item:last-child { border-bottom: 1px solid var(--line-dark); }
+.reason-number { font: 800 var(--size-body)/1.4 var(--font-heading); margin-bottom: var(--space-1); }
+.reason-item h3 { font-size: min(28px, 7.2vw); letter-spacing: 0; margin-bottom: var(--space-2); }
+
+/* 宿の紹介（田畑の広がりを画面いっぱいに） */
+.inn { padding-top: 0; }
+.inn-photo img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: 30% 50%; }
+.inn-body { padding-top: var(--space-5); }
+.inn .section-head { margin-bottom: var(--space-3); }
+
+/* 体験の紹介（縦長と横長の2枚組み） */
+.farm-grid { display: grid; gap: var(--space-2); grid-template-columns: 1fr 1fr; margin-bottom: var(--space-4); }
+.farm-grid img { width: 100%; height: auto; object-fit: cover; border-radius: var(--radius); }
+.farm-wide { grid-column: 1 / -1; }
+.farm-wide img { aspect-ratio: 3 / 2; }
+.farm-tall img { aspect-ratio: 3 / 4; }
+.farm .section-head { margin-bottom: var(--space-4); }
+.farm h3 { letter-spacing: 0; margin-bottom: var(--space-1); }
+
+/* 宿泊案内（ペットの写真と並べる） */
+.stay-photo img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 78%; border-radius: var(--radius); }
+.stay-photo { margin-bottom: var(--space-4); }
+.stay .section-head { margin-bottom: var(--space-4); }
+.stay-list { margin-bottom: var(--space-4); border-top: 1px solid var(--line-dark); }
+.stay-list > div { border-bottom: 1px solid var(--line-dark); padding-block: var(--space-2); }
+.stay-list dd { font: 800 24px/1.6 var(--font-heading); }
+
+/* 宿について */
+.host-name { font: 800 min(72px, 15vw)/1.2 var(--font-heading); letter-spacing: .04em; margin-bottom: var(--space-1); }
+.host-role { border-bottom: 1px solid var(--line-light); padding-bottom: var(--space-3); margin-bottom: var(--space-3); }
+
+/* 最終CTA */
+.closing { background: var(--color-tint); padding-block: var(--section); }
+.closing-title { font-size: min(44px, 7.4vw); line-height: 1.4; letter-spacing: 0; }
+.closing-text { margin-block: var(--space-3) var(--space-4); }
+.section-title { letter-spacing: .02em; }
+.site-footer .footer-name { font-size: 24px; letter-spacing: .04em; }
+
+/* アクセス */
+.access-grid { display: grid; gap: var(--space-4); }
+.access-info > div { padding-block: var(--space-2); border-top: 1px solid var(--line-dark); }
+.access-info > div:last-child { border-bottom: 1px solid var(--line-dark); }
+.access-info dt { font-weight: 500; }
+.access-info a, .footer-info a { display: inline-flex; align-items: center; min-height: 44px; }
+.map { width: 100%; height: 400px; background: #cbd6b0; border-radius: var(--radius); }
+
+/* よくある質問 */
+.faq-list { border-top: 1px solid var(--line-dark); }
+.faq-item { border-bottom: 1px solid var(--line-dark); }
+.faq-question { width: 100%; min-height: 72px; padding: var(--space-3) 0; border: 0; background: none; color: inherit; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); font: 500 16px/1.6 var(--font-body); letter-spacing: .02em; text-align: left; }
+.faq-mark { position: relative; flex: 0 0 16px; height: 16px; }
+.faq-mark::before, .faq-mark::after { content: ""; position: absolute; top: 7px; left: 0; width: 16px; height: 1px; background: currentColor; transition: transform .2s; }
+.faq-question[aria-expanded="false"] .faq-mark::after { transform: rotate(90deg); }
+.faq-answer { padding: 0 var(--space-4) var(--space-3) 0; }
+.faq-answer[hidden] { display: none; }
+
+/* フッター */
+.site-footer { background: var(--color-base); color: var(--color-paper); padding-block: var(--space-5) var(--space-4); border-top: 1px solid var(--line-light); }
+.footer-name { font: 400 var(--size-s)/1.4 var(--font-heading); letter-spacing: .08em; margin-bottom: var(--space-2); }
+.footer-info { font-style: normal; }
+.footer-about { margin-top: var(--space-3); }
+.footer-credit { margin-top: var(--space-4); font-size: var(--size-note); }
+
+/* スマホの固定バー */
+.call-bar { position: fixed; inset: auto 0 0; z-index: 10; display: flex; align-items: center; justify-content: center; min-height: calc(56px + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom); background: var(--color-accent); color: #fff; font-weight: 500; letter-spacing: .16em; text-decoration: none; transform: translateY(100%); visibility: hidden; transition: transform .3s ease, visibility .3s; }
+.call-bar:focus-visible { outline-offset: -8px; }
+.call-bar.is-visible { transform: none; visibility: visible; }
+@media (max-width: 767px) {
+  body { padding-bottom: calc(56px + env(safe-area-inset-bottom)); background: var(--color-base); }
+}
+
+/* フェードイン（JavaScriptが動くときだけ） */
+.js .fade { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; }
+.js .fade.is-shown { opacity: 1; transform: none; }
+
+/* 背の低いスマホ */
+@media (max-width: 767px) and (max-height: 740px) {
+  .hero-title { top: 64px; }
+  .hero-foot { padding-bottom: var(--space-2); }
+  .hero-sub { margin-bottom: var(--space-2); }
+}
+
+/* タブレット以上 */
+@media (min-width: 768px) {
+  .call-bar { display: none; }
+  .actions { flex-direction: row; flex-wrap: wrap; }
+  .button { min-width: 304px; }
+  .site-header .container { min-height: 80px; }
+  .header-name { font-size: 20px; }
+  .hero-title { top: 80px; }
+  .hero-foot { padding-bottom: var(--space-4); }
+  .hero-catch { font-size: 40px; }
+  .reason-item { display: grid; grid-template-columns: 64px 1fr 1fr; gap: var(--space-3); padding-block: var(--space-4); }
+  .reason-item h3 { margin: 0; }
+  .reason-number { padding-top: 8px; }
+  .inn-photo img { aspect-ratio: 2 / 1; object-position: 50% 60%; }
+  .inn-body { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); align-items: end; }
+  .inn .section-head { margin: 0; }
+  .farm-grid { grid-template-columns: 5fr 3fr 3fr; }
+  .farm-wide { grid-column: auto; }
+  .farm-wide img, .farm-tall img { height: 100%; aspect-ratio: auto; min-height: 400px; }
+  .stay-grid { display: grid; grid-template-columns: 5fr 7fr; gap: var(--space-4); align-items: center; }
+  .stay-photo { margin: 0; }
+  .stay .button { min-width: 256px; flex: 1; }
+  .host-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); align-items: end; }
+  .host-grid .section-head { margin: 0; }
+  .map { height: 480px; }
+  .faq-question { font-size: 20px; }
+  .closing-title { font-size: min(56px, 7vw); }
+}
+@media (min-width: 1024px) {
+  .hero-photo::after { background: linear-gradient(0deg, rgba(29,47,32,.92), rgba(29,47,32,.6) 30%, rgba(29,47,32,0) 56%); }
+  .hero-title { top: 72px; }
+  .hero-title { display: flex; align-items: flex-start; gap: .02em; }
+  .name-place { font-size: .13em; letter-spacing: .04em; margin-top: 4.5em; }
+  .hero-foot { display: flex; align-items: flex-end; justify-content: space-between; }
+  .hero-sub { margin-bottom: 0; }
+  .stay-grid { gap: var(--space-5); }
+  .access-grid { grid-template-columns: 5fr 7fr; }
+  .faq .container { display: grid; grid-template-columns: 5fr 7fr; gap: var(--space-4); }
+  .faq .section-title { font-size: 32px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .fade { opacity: 1; transform: none; }
+}
+
+.button-primary, a.call-bar { color: #fff; }
+</style>
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<!-- ヘッダー -->
+<header class="site-header">
+  <div class="container">
+    <span class="header-name">Leafs azumino</span>
+    <a class="header-call" href="tel:09025291366">電話する</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ファーストビュー -->
+  <section class="hero" id="top">
+    <div class="hero-photo"><picture><source media="(min-width: 1024px)" srcset="https://images.unsplash.com/photo-1446031951969-354c9c482c64?q=50&amp;w=1600&amp;h=1000&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.5&amp;fp-z=1"><img src="https://images.unsplash.com/photo-1446031951969-354c9c482c64?q=58&amp;w=1200&amp;h=1800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.42&amp;fp-y=0.5&amp;fp-z=1" srcset="https://images.unsplash.com/photo-1446031951969-354c9c482c64?q=58&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.42&amp;fp-y=0.5&amp;fp-z=1 800w, https://images.unsplash.com/photo-1446031951969-354c9c482c64?q=58&amp;w=1200&amp;h=1800&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.42&amp;fp-y=0.5&amp;fp-z=1 1200w" sizes="(min-width: 768px) 120vw, 330vw" width="1200" height="1800" loading="eager" fetchpriority="high" alt="薄い霧のかかる田園と木立、その向こうに連なる青い山並み" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1468352951938-0b0d40107151?q=58&amp;w=1200&amp;h=1800&amp;auto=format&amp;fit=crop'"></picture></div>
+    <h1 class="hero-title" aria-label="Leafs azumino"><span class="name-leaf" aria-hidden="true">Leafs</span><span class="name-place" aria-hidden="true">azumino</span></h1>
+    <div class="hero-foot">
+      <div>
+        <p class="hero-catch"><span class="phrase">採れたての安曇野に、</span><br><span class="phrase">ペットと泊まる。</span></p>
+        <p class="hero-sub"><span class="phrase">堀金烏川の農家民宿、</span><span class="phrase">Leafs azumino。</span><br><span class="phrase">有機野菜の収穫体験ができます。</span></p>
+      </div>
+      <div class="actions">
+          <a class="button button-primary" href="tel:09025291366">電話で予約・問い合わせる</a>
+        </div>
+    </div>
+  </section>
+
+  <!-- 選ばれる理由 -->
+  <section class="section section-light reason" id="reason">
+    <div class="container">
+      <div class="section-head fade">
+        <p class="sublabel" lang="en">REASON</p>
+        <h2 class="section-title"><span class="phrase">野菜を採る。</span><span class="phrase">ペットもいる。</span></h2>
+      </div>
+      <div class="reason-list">
+        <article class="reason-item fade">
+          <p class="reason-number" aria-hidden="true">01</p>
+          <h3><span class="phrase">畑に入って、</span><span class="phrase">有機野菜を採る。</span></h3>
+          <p>農園の宿だから、収穫体験ができます。自分の手で採った野菜は、旅の話の種にもなります。</p>
+        </article>
+        <article class="reason-item fade">
+          <p class="reason-number" aria-hidden="true">02</p>
+          <h3><span class="phrase">ペットを、</span><span class="phrase">留守番させない。</span></h3>
+          <p>ペット同伴で泊まれます。いつもの家族そろって、安曇野へ来られます。</p>
+        </article>
+        <article class="reason-item fade">
+          <p class="reason-number" aria-hidden="true">03</p>
+          <h3><span class="phrase">迎えも相談も、</span><span class="phrase">宿におまかせ。</span></h3>
+          <p>送迎があります。移住相談ができる宿として、安曇野市の公式一覧にも載っています。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 宿の紹介 -->
+  <section class="section section-dark inn" id="inn">
+    <div class="inn-photo"><img src="https://images.unsplash.com/photo-1468352951938-0b0d40107151?q=58&amp;w=1600&amp;h=1200&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1468352951938-0b0d40107151?q=58&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1468352951938-0b0d40107151?q=58&amp;w=1600&amp;h=1200&amp;auto=format&amp;fit=crop 1600w" sizes="(min-width: 768px) 100vw, 135vw" width="1600" height="1200" loading="lazy" decoding="async" alt="山すそに雲が低くかかる、緑の林と黄緑の野原" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1446031951969-354c9c482c64?q=58&amp;w=1600&amp;h=1200&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.42&amp;fp-y=0.5&amp;fp-z=1'"></div>
+    <div class="container inn-body">
+      <div class="section-head fade">
+        <p class="sublabel" lang="en">THE FARM INN</p>
+        <h2 class="section-title"><span class="phrase">畑のそばへ、</span><span class="phrase">泊まりに行く。</span></h2>
+      </div>
+      <p class="fade"><span class="phrase">Leafs azuminoは、</span><span class="phrase">安曇野市堀金烏川の農家民宿です。</span><br><span class="phrase">まわりは農園と田畑。</span><br><span class="phrase">畑に出て、</span><span class="phrase">土の近くで一日を過ごせます。</span></p>
+    </div>
+  </section>
+
+  <!-- 体験の紹介 -->
+  <section class="section section-light farm" id="experience">
+    <div class="container">
+      <div class="section-head fade">
+        <p class="sublabel" lang="en">EXPERIENCE</p>
+        <h2 class="section-title"><span class="phrase">今日の野菜は、</span><span class="phrase">自分の手で採る。</span></h2>
+      </div>
+      <div class="farm-grid fade">
+        <div class="farm-wide"><img src="https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?q=58&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?q=58&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?q=58&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width: 768px) 60vw, 100vw" width="1200" height="800" loading="lazy" decoding="async" alt="木立に囲まれた菜園に育つ、レタスやネギの葉" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1622206151226-18ca2c9ab4a1?q=58&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop'"></div>
+        <div class="farm-tall"><img src="https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?q=58&amp;w=800&amp;h=1067&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.55&amp;fp-z=1" srcset="https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?q=58&amp;w=400&amp;h=534&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.55&amp;fp-z=1 400w, https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?q=58&amp;w=800&amp;h=1067&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.55&amp;fp-z=1 800w" sizes="(min-width: 768px) 30vw, 50vw" width="800" height="1067" loading="lazy" decoding="async" alt="葉がついたまま束ねた、掘りたてのようなにんじん" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?q=58&amp;w=800&amp;h=1067&amp;auto=format&amp;fit=crop'"></div>
+        <div class="farm-tall"><img src="https://images.unsplash.com/photo-1515150144380-bca9f1650ed9?q=58&amp;w=800&amp;h=1067&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.5&amp;fp-z=1" srcset="https://images.unsplash.com/photo-1515150144380-bca9f1650ed9?q=58&amp;w=400&amp;h=534&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.5&amp;fp-z=1 400w, https://images.unsplash.com/photo-1515150144380-bca9f1650ed9?q=58&amp;w=800&amp;h=1067&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.5&amp;fp-z=1 800w" sizes="(min-width: 768px) 30vw, 50vw" width="800" height="1067" loading="lazy" decoding="async" alt="畑の葉に、じょうろで水をかけているところ" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1591857177580-dc82b9ac4e1e?q=58&amp;w=800&amp;h=1067&amp;auto=format&amp;fit=crop'"></div>
+      </div>
+      <h3 class="fade">有機野菜の収穫体験</h3>
+      <p class="fade"><span class="phrase">葉をかき分けて、</span><span class="phrase">実や根を探すところから。</span><br><span class="phrase">その時期に採れる野菜は、</span><span class="phrase">予約のときにお尋ねください。</span></p>
+    </div>
+  </section>
+
+  <!-- 宿泊案内 -->
+  <section class="section section-tint stay" id="stay">
+    <div class="container stay-grid">
+      <div class="stay-photo fade"><img src="https://images.unsplash.com/photo-1591225472821-23fa84bded0b?q=58&amp;w=1000&amp;h=1250&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.85&amp;fp-z=1" srcset="https://images.unsplash.com/photo-1591225472821-23fa84bded0b?q=58&amp;w=800&amp;h=1000&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.85&amp;fp-z=1 800w, https://images.unsplash.com/photo-1591225472821-23fa84bded0b?q=58&amp;w=1000&amp;h=1250&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.5&amp;fp-y=0.85&amp;fp-z=1 1000w" sizes="(min-width: 768px) 42vw, 100vw" width="1000" height="1250" loading="lazy" decoding="async" alt="背の高い麦畑の前にすわる、茶色い毛の犬" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1446031951969-354c9c482c64?q=58&amp;w=1000&amp;h=1250&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-x=0.42&amp;fp-y=0.5&amp;fp-z=1'"></div>
+      <div>
+        <div class="section-head fade">
+        <p class="sublabel" lang="en">STAY</p>
+        <h2 class="section-title"><span class="phrase">ペットも一緒に、</span><span class="phrase">荷物をほどく。</span></h2>
+      </div>
+        <dl class="stay-list fade">
+          <div><dt>ペット</dt><dd>同伴できます</dd></div>
+          <div><dt>送迎</dt><dd>あります</dd></div>
+          <div><dt>料金</dt><dd>お問い合わせください</dd></div>
+          <div><dt>予約方法</dt><dd>電話かメール</dd></div>
+        </dl>
+        <div class="actions">
+          <a class="button button-primary" href="tel:09025291366">電話で予約・問い合わせる</a>
+          <a class="button button-secondary" href="mailto:leafs.azumino@gmail.com">メールで予約・問い合わせる</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 宿について -->
+  <section class="section section-dark host" id="host">
+    <div class="container host-grid">
+      <div class="section-head fade">
+        <p class="sublabel" lang="en">YOUR HOST</p>
+        <h2 class="section-title"><span class="phrase">泊まりながら、</span><span class="phrase">移住の相談もできる。</span></h2>
+      </div>
+      <div class="fade">
+        <p class="host-name">川島康弘</p>
+        <p class="host-role">Leafs azumino 宿主／移住相談の相談員</p>
+        <p><span class="phrase">移住相談ができる宿として、</span><span class="phrase">安曇野市の公式一覧に載っています。</span><br><span class="phrase">農園と宿の様子は、Instagramの</span><span class="phrase">@farmers_inn_leafsで発信中です。</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- アクセス -->
+  <section class="section section-tint access" id="access">
+    <div class="container">
+      <div class="section-head fade">
+        <p class="sublabel" lang="en">ACCESS</p>
+        <h2 class="section-title"><span class="phrase">安曇野市堀金烏川、</span><span class="phrase">畑のある宿へ。</span></h2>
+      </div>
+      <div class="access-grid">
+        <dl class="access-info fade">
+          <div><dt>所在地</dt><dd><span class="phrase">長野県安曇野市</span><span class="phrase">堀金烏川2189-28</span></dd></div>
+          <div><dt>電話番号</dt><dd><a href="tel:09025291366">090-2529-1366</a></dd></div>
+          <div><dt>メールアドレス</dt><dd><a href="mailto:leafs.azumino@gmail.com">leafs.azumino@gmail.com</a></dd></div>
+        </dl>
+        <iframe class="map" src="https://maps.google.com/maps?q=%E9%95%B7%E9%87%8E%E7%9C%8C%E5%AE%89%E6%9B%87%E9%87%8E%E5%B8%82%E5%A0%80%E9%87%91%E7%83%8F%E5%B7%9D2189-28+Leafs%20azumino&amp;output=embed" title="Leafs azumino（長野県安曇野市堀金烏川2189-28）の地図" width="640" height="480" loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- よくある質問 -->
+  <section class="section section-light faq" id="faq">
+    <div class="container">
+      <div class="section-head fade">
+        <p class="sublabel" lang="en">FAQ</p>
+        <h2 class="section-title"><span class="phrase">来る前に、</span><span class="phrase">聞いておきたいこと。</span></h2>
+      </div>
+      <div class="faq-list fade">
+        <div class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="true" aria-controls="faq-1">ペットは連れて行けますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-1"><p>はい、ペット同伴で泊まれます。種類や頭数は、予約のときにお知らせください。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="true" aria-controls="faq-2">どんな体験ができますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-2"><p>有機野菜の収穫体験ができます。農園のある農家民宿なので、畑で野菜を採れます。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="true" aria-controls="faq-3">送迎はありますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-3"><p>あります。場所や時間のご希望は、予約のときにご相談ください。</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="true" aria-controls="faq-4">料金はいくらですか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-4"><p>お問い合わせください。電話かメールで、日にちと人数をお知らせいただければご案内します。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最終CTA -->
+  <section class="closing" id="contact">
+    <div class="container fade">
+      <h2 class="closing-title"><span class="phrase">採れたての安曇野に、</span><br><span class="phrase">ペットと泊まる。</span></h2>
+      <p class="closing-text"><span class="phrase">日にちと人数、</span><span class="phrase">ペットのことをお知らせください。</span></p>
+      <div class="actions">
+          <a class="button button-primary" href="tel:09025291366">電話で予約・問い合わせる</a>
+          <a class="button button-secondary" href="mailto:leafs.azumino@gmail.com">メールで予約・問い合わせる</a>
+        </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- フッター -->
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer-name">Leafs azumino</p>
+    <address class="footer-info">
+      <span class="phrase">長野県安曇野市</span><span class="phrase">堀金烏川2189-28</span><br>
+      電話 <a href="tel:09025291366">090-2529-1366</a><br>
+      メール <a href="mailto:leafs.azumino@gmail.com">leafs.azumino@gmail.com</a>
+    </address>
+    <p class="footer-about">このサイトはLeafs azuminoの紹介ページです。写真はイメージです。</p>
+    <p class="footer-credit">このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+  </div>
+</footer>
+
+<!-- スマホの固定バー -->
+<a class="call-bar" href="tel:09025291366">電話する</a>
+
+<script>
+(function () {
+  // アコーディオン（JavaScriptが動くときだけ閉じておく）
+  document.querySelectorAll('.faq-question').forEach(function (button) {
+    var answer = document.getElementById(button.getAttribute('aria-controls'));
+    function set(open) { button.setAttribute('aria-expanded', String(open)); answer.hidden = !open; }
+    set(false);
+    button.addEventListener('click', function () { set(button.getAttribute('aria-expanded') !== 'true'); });
+  });
+
+  var bar = document.querySelector('.call-bar');
+  var fades = document.querySelectorAll('.fade');
+  if (!('IntersectionObserver' in window)) {
+    fades.forEach(function (el) { el.classList.add('is-shown'); });
+    bar.classList.add('is-visible');
+    return;
+  }
+
+  // ファーストビューを過ぎたら固定バーを出す
+  new IntersectionObserver(function (entries) {
+    bar.classList.toggle('is-visible', !entries[entries.length - 1].isIntersecting);
+  }).observe(document.querySelector('.hero'));
+
+  // 同時に見えた要素を0.1秒ずつずらして表示する
+  var fader = new IntersectionObserver(function (entries) {
+    entries.filter(function (e) { return e.isIntersecting; }).forEach(function (e, i) {
+      e.target.style.transitionDelay = i * 0.1 + 's';
+      e.target.classList.add('is-shown');
+      fader.unobserve(e.target);
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  fades.forEach(function (el) { fader.observe(el); });
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
